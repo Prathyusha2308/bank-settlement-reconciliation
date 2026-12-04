@@ -1,0 +1,4 @@
+('A', 1000, 1000, 'matched')
+('B', 750, 700, 'amount_mismatch')
+('C', 500, None, 'ledger_only')
+('D', None, 900, 'settlement_only')
